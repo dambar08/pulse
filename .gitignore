@@ -38,3 +38,15 @@
 !/app/assets/builds/.keep
 
 /node_modules
+
+# Ignore bundled gem
+/vendor/bundle
+
+# Ignore agents
+.agents
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+CONVENTIONS.md
+QWEN.md
+/docs/agents/*
