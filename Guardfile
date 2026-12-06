@@ -41,7 +41,7 @@ guard :bundler do
   require 'guard/bundler/verify'
   helper = Guard::Bundler::Verify.new
 
-  files = ['Gemfile']
+  files = [ 'Gemfile' ]
   files += Dir['*.gemspec'] if files.any? { |f| helper.uses_gemspec?(f) }
 
   # Assume files are symlinked from somewhere
@@ -74,7 +74,7 @@ guard :rspec, cmd: "bundle exec rspec" do
   dsl.watch_spec_files_for(ruby.lib_files)
 
   # Rails files
-  rails = dsl.rails(view_extensions: %w(erb haml slim))
+  rails = dsl.rails(view_extensions: %w[erb haml slim])
   dsl.watch_spec_files_for(rails.app_files)
   dsl.watch_spec_files_for(rails.views)
 
