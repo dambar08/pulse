@@ -1,0 +1,32 @@
+# Refer for explanation to following link:
+# https://lefthook.dev/configuration/
+
+pre-commit:
+  parallel: true
+  commands:
+    rubocop:
+      glob: "*.rb"
+      run: bundle exec rubocop {staged_files}
+      stage_fixed: true
+
+    herb_lint:
+      glob: "*.erb"
+      run: bundle exec herb_format {staged_files}
+      stage_fixed: true
+
+    # prettier:
+    #   glob: "*.{js,jsx,ts,tsx,json,css,scss,md,yml}"
+    #   run: bunx prettier --write {staged_files}
+    #   stage_fixed: true
+
+pre-push:
+  parallel: true
+  commands:
+    rspec:
+      run: bundle exec rspec
+
+    brakeman:
+      run: bundle exec brakeman --no-pager
+
+    bundle-audit:
+      run: bundle exec bundle-audit check --update
