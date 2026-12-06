@@ -156,6 +156,12 @@ GEM
       guard (~> 2.1)
       guard-compat (~> 1.1)
       rspec (>= 2.99.0, < 4.0)
+    herb (0.11.3-aarch64-linux-gnu)
+    herb (0.11.3-aarch64-linux-musl)
+    herb (0.11.3-arm-linux-gnu)
+    herb (0.11.3-arm-linux-musl)
+    herb (0.11.3-x86_64-linux-gnu)
+    herb (0.11.3-x86_64-linux-musl)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     image_processing (2.0.3)
@@ -453,6 +459,7 @@ DEPENDENCIES
   guard-bundler
   guard-rails
   guard-rspec
+  herb (~> 0.11.3)
   image_processing (~> 2.0.3)
   jbuilder
   jsbundling-rails

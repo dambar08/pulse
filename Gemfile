@@ -64,7 +64,7 @@ group :development do
   gem "guard-rails", require: false
   gem "guard-rspec", require: false
   gem "guard-bundler", require: false
-
+  gem "herb", require: false
 end
 
 group :test do
@@ -72,3 +72,5 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+
