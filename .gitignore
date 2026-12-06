@@ -51,3 +51,7 @@ CONVENTIONS.md
 QWEN.md
 /docs/agents/*
 skills-lock.json
+
+# Ignore key files for decrypting credentials and more.
+/config/credentials/*.key
+
