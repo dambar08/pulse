@@ -5,6 +5,8 @@ class CreateUsers < ActiveRecord::Migration[8.1]
       t.string :password_digest, null: false
       t.datetime :email_confirmed_at
       t.datetime :last_login_at
+      t.string :full_name
+      t.string :role, default: "USER", null: false
       t.timestamps
     end
     add_index :users, :email_address, unique: true
