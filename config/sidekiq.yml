@@ -1,0 +1,24 @@
+:concurrency: 10
+:timeout: 25
+
+:queues: &queues
+  - ["default", 1]
+  - ["low_priority", 10]
+  - ["medium_priority", 100]
+  - ["high_priority", 1000]
+  - ["scheduler", 1000]
+  - ["mailers", 1000]
+
+development:
+  :concurrency: 2
+
+test:
+  :concurrency: 2
+  :queues: *queues
+
+production:
+  :concurrency: 10
+  :queues: *queues
+
+:queues:
+  
