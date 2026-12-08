@@ -397,6 +397,16 @@ GEM
       rubyzip (>= 1.2.2, < 4.0)
       websocket (~> 1.0)
     shellany (0.0.1)
+    sidekiq (8.1.8)
+      connection_pool (>= 3.0.0)
+      json (>= 2.16.0)
+      logger (>= 1.7.0)
+      rack (>= 3.2.0)
+      redis-client (>= 0.29.0)
+    sidekiq-unique-jobs (8.1.0)
+      concurrent-ruby (~> 1.0, >= 1.0.5)
+      sidekiq (>= 7.0.0, < 9.0.0)
+      thor (>= 1.0, < 3.0)
     sshkit (1.25.1)
       base64
       logger
@@ -473,6 +483,8 @@ DEPENDENCIES
   rspec-rails (~> 8.1)
   rubocop-rails-omakase
   selenium-webdriver
+  sidekiq (~> 8.1)
+  sidekiq-unique-jobs (~> 8.1)
   stimulus-rails
   thruster
   turbo-rails
