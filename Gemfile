@@ -28,6 +28,9 @@ group :development, :test do
   gem "pundit", "~> 2.5"
   gem "factory_bot_rails", "~> 6.5"
   gem "dotenv-rails", "~> 3.2"
+  gem "pry-rails", "~> 0.3.11"
+  gem "pry", "~> 0.16.1"
+  gem "faker", "~> 3.8"
 end
 
 group :development do
@@ -42,6 +45,13 @@ end
 group :test do
   gem "capybara" # Use system testing [https://guides.rubyonrails.org/testing.html#system-testing]
   gem "selenium-webdriver"
+  gem "pundit-matchers", "~> 4.0"
+  gem "rspec-retry", "~> 0.6.2"
+  gem "shoulda-matchers", "~> 8.0"
+  gem "simplecov", "~> 1.3"
+  gem "timecop", "~> 0.9.11"
+  gem "webmock", "~> 4.4"
 end
+
 
 
