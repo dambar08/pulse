@@ -1,4 +1,4 @@
-# A sample Guardfile
+# Guardfile
 # More info at https://github.com/guard/guard#readme
 
 ## Uncomment and set this to only include directories you want to watch
@@ -31,9 +31,9 @@
 # zeus: false                          # enables zeus gem.
 # CLI: 'rails server'                  # customizes runner command. Omits all options except `pid_file`!
 
-guard 'rails' do
-  watch('Gemfile.lock')
-  watch(%r{^(config|lib)/.*})
+guard 'rails', start_on_start: false, environment: 'development', timeout: 30 do
+    watch('Gemfile.lock')
+    watch(%r{^(app|config|lib)/.*})
 end
 
 guard :bundler do
