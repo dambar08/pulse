@@ -16,10 +16,10 @@ version: 0.11.3
 # # Framework and template engine configuration
 #
 # # Options: ruby | actionview | hanami | sinatra (default: ruby)
-# framework: ruby
+framework: actionview
 #
 # # Options: erubi | erb | herb (default: erubi)
-# template_engine: erubi
+template_engine: erubi
 
 # files:
 #   # Additional patterns beyond the defaults (**.html, **.rhtml, **.html.erb, etc.)
@@ -32,11 +32,11 @@ version: 0.11.3
 #     - 'public/**/*'
 #     - 'tmp/**/*'
 
-# engine:
-#   validators:
-#     security: true       # default: true
-#     nesting: true        # default: true
-#     accessibility: true  # default: true
+engine:
+  validators:
+    security: true       # default: true
+    nesting: true        # default: true
+    accessibility: true  # default: true
 
 linter:
   enabled: true
