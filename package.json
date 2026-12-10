@@ -2,6 +2,11 @@
   "name": "app",
   "private": true,
   "devDependencies": {
+    "@herb-tools/formatter": "^0.11.3",
+    "@herb-tools/highlighter": "^0.11.3",
+    "@herb-tools/language-server": "^0.11.3",
+    "@herb-tools/linter": "^0.11.3",
+    "@herb-tools/printer": "^0.11.3",
     "esbuild": "^0.28.2"
   },
   "scripts": {
