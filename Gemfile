@@ -19,6 +19,9 @@ gem "kamal", require: false # Deploy this application anywhere as a Docker conta
 gem "thruster", require: false # Add HTTP asset caching/compression and X-Sendfile acceleration to Puma [https://github.com/basecamp/thruster/]
 gem "image_processing", "~> 2.0.3" # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem "pagy", "~> 43.8"
+gem "rack-attack", "~> 6.8"
+gem "rack-cors", "~> 3.0"
+gem "rack-timeout", "~> 0.7.0"
 
 group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude" # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
@@ -32,10 +35,13 @@ group :development, :test do
   gem "pry-rails", "~> 0.3.11"
   gem "pry", "~> 0.16.1"
   gem "faker", "~> 3.8"
+  gem "rack-mini-profiler", "~> 5.0"
 end
 
 group :development do
   gem "web-console" # Use console on exceptions pages [https://github.com/rails/web-console]
+  gem "better_errors", "~> 2.10"
+  gem "binding_of_caller", "~> 2.0"
   gem "guard", require: false
   gem "guard-rails", require: false
   gem "guard-rspec", require: false
@@ -53,3 +59,6 @@ group :test do
   gem "timecop", "~> 0.9.11"
   gem "webmock", "~> 4.4"
 end
+
+
+
