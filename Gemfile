@@ -56,7 +56,7 @@ group :test do
   gem "rspec-retry", "~> 0.6.2"
   gem "shoulda-matchers", "~> 8.0"
   gem "simplecov", "~> 1.3"
-  gem "timecop", "~> 0.9.11"
+  gem "timecop", "~> 0.9.12"
   gem "webmock", "~> 4.4"
 end
 
