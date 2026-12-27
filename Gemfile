@@ -35,7 +35,7 @@ group :development, :test do
   gem "pry-rails", "~> 0.3.11"
   gem "pry", "~> 0.16.1"
   gem "faker", "~> 3.8"
-  gem "rack-mini-profiler", "~> 5.0"
+  gem "rack-mini-profiler", "~> 6.0"
 end
 
 group :development do
